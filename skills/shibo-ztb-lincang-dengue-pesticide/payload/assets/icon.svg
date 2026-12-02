@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="bg" gradientUnits="userSpaceOnUse" x1="0" y1="48" x2="0" y2="976">
+      <stop offset="0" stop-color="#16212C"/>
+      <stop offset="1" stop-color="#2F4C61"/>
+    </linearGradient>
+  </defs>
+
+  <!-- folded-corner tender document base -->
+  <rect x="48" y="48" width="928" height="928" rx="150" fill="url(#bg)"/>
+  <path d="M820 48 L976 48 L976 206 Z" fill="#5C7C93"/>
+  <path d="M820 48 L976 206 L820 206 Z" fill="#8FB0C6"/>
+
+  <!-- ground line -->
+  <rect x="196" y="872" width="632" height="20" rx="10" fill="#F2C14E"/>
+
+  <!-- white compression sprayer (disinfestation application) -->
+  <rect x="300" y="320" width="160" height="180" rx="30" fill="#FFFFFF"/>
+  <rect x="316" y="424" width="128" height="12" rx="6" fill="#1A2834"/>
+  <rect x="366" y="262" width="26" height="60" rx="8" fill="#FFFFFF"/>
+  <rect x="452" y="338" width="82" height="22" rx="10" fill="#FFFFFF"/>
+  <rect x="530" y="330" width="30" height="38" rx="8" fill="#FFFFFF"/>
+  <circle cx="596" cy="348" r="15" fill="#FFFFFF"/>
+  <circle cx="630" cy="338" r="12" fill="#FFFFFF"/>
+  <circle cx="658" cy="330" r="10" fill="#FFFFFF"/>
+  <circle cx="682" cy="323" r="8" fill="#FFFFFF"/>
+  <circle cx="702" cy="318" r="6" fill="#FFFFFF"/>
+
+  <!-- white mosquito (vector), rotated -25deg about (648, 632) -->
+  <g transform="rotate(-25 648 632)">
+    <ellipse cx="652" cy="566" rx="90" ry="42" fill="#FFFFFF"/>
+    <ellipse cx="648" cy="632" rx="100" ry="44" fill="#FFFFFF"/>
+    <circle cx="540" cy="620" r="26" fill="#FFFFFF"/>
+    <polygon points="518,626 532,622 484,682 472,672" fill="#FFFFFF"/>
+    <line x1="532" y1="602" x2="488" y2="566" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round"/>
+    <line x1="544" y1="598" x2="508" y2="558" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round"/>
+    <polyline points="588,668 560,716 532,754" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="648,674 646,728 640,772" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="708,668 740,716 772,754" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- dark slash band across the mosquito (vector control) -->
+  <line x1="548" y1="730" x2="752" y2="548" stroke="#1A2834" stroke-width="38"/>
+</svg>
